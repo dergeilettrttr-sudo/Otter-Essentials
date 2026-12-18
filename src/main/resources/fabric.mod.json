@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "otter_essentials",
+	"version": "${version}",
+	"name": "0tt3r Essentials",
+	"description": "Menü mit Design-Presets, Drop Protection, Item-Counter und Inventory Save.",
+	"authors": ["0tt3r"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"main": ["dev.otter.essentials.OtterEssentials"],
+		"client": ["dev.otter.essentials.client.OtterEssentialsClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
